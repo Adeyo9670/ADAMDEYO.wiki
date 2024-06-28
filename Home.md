@@ -1,0 +1,2 @@
+Welcome to the ADAMDEYO wiki!
+I would like to start building the future we were promised with flying vehicles clean energy and all the other good stuff too I don't have much experience coding and could use some help.``
